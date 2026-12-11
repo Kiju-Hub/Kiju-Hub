@@ -1,4 +1,4 @@
-[![박기주 · Project Orbit 포트폴리오 열기](assets/project-orbit.webp)](https://kiju-project-orbit.gngngn1352.chatgpt.site/)
+[![박기주 포트폴리오 열기](assets/wine-drift.gif)](https://kiju-project-orbit.gngngn1352.chatgpt.site/)
 
 **박기주** · Software & Embedded Systems
 
